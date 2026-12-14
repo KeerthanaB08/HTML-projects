@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cake Shop Portfolio</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            color: #fff;
+            scroll-behavior: smooth;
+        }
+
+        /* Navigation */
+        nav {
+            width: 100%;
+            position: fixed;
+            top: 0;
+            left: 0;
+            background: rgba(0, 0, 0, 0.7);
+            padding: 15px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            z-index: 1000;
+        }
+
+        nav h1 {
+            font-size: 24px;
+            color: #ffaad4;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+        }
+
+        nav ul li {
+            margin-left: 20px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: #fff;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: #ffaad4;
+        }
+
+        /* Section Styling */
+        section {
+            min-height: 100vh;
+            padding: 80px 50px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            background-size: cover;
+            background-position: center;
+            position: relative;
+        }
+
+        section::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.55);
+            /* dark overlay */
+            z-index: 0;
+        }
+
+        section div {
+            position: relative;
+            z-index: 1;
+        }
+
+        section h2 {
+            font-size: 40px;
+            margin-bottom: 20px;
+            color: #ffaad4;
+        }
+
+        section p {
+            max-width: 700px;
+            font-size: 18px;
+            line-height: 1.5;
+            margin: auto;
+        }
+
+        /* Bakery Background images */
+        #about {
+            background-image: url('https://images.unsplash.com/photo-1578985545062-69928b1d9587');
+        }
+
+        #services {
+            background-image: url('https://images.unsplash.com/photo-1600891964599-f61ba0e24092');
+        }
+
+        #portfolio {
+            background-image: url('https://thfvnext.bing.com/th/id/OIP.XB-5pjKo54hz18eJhe33IgHaEo?w=295&h=184&c=7&r=0&o=5&cb=thfvnext&pid=1.7');
+        }
+
+        #team {
+            background-image: url('https://image.slidesdocs.com/responsive-images/background/cake-chocolate-blueberry-powerpoint-background_8989b81682__960_540.jpg');
+        }
+
+        #contact {
+            background-image: url('https://tse3.mm.bing.net/th/id/OIP.U-mpCD6B5CyQi8efTM42wAHaEK?cb=thfvnext&rs=1&pid=ImgDetMain&o=7&rm=3');
+        }
+
+        /* Footer */
+        footer {
+            background: #111;
+            text-align: center;
+            padding: 20px;
+            font-size: 14px;
+            color: #ccc;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav>
+        <h1>Sweet Treats Bakery</h1>
+        <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#portfolio">Portfolio</a></li>
+            <li><a href="#team">Team</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- About -->
+    <section id="about">
+        <div>
+            <h2>About Us</h2>
+            <p>Welcome to Sweet Treats Bakery! We make delicious cakes, pastries, and desserts for all occasions using
+                fresh ingredients and lots of love.</p>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services">
+        <div>
+            <h2>Our Services</h2>
+            <p>We specialize in birthday cakes, wedding cakes, custom cupcakes, and a wide range of baked delights.</p>
+        </div>
+    </section>
+
+    <!-- Portfolio -->
+    <section id="portfolio">
+        <div>
+            <h2>Our Creations</h2>
+            <p>Explore our mouth-watering creations, from classic chocolate cakes to custom designer cakes that wow your
+                guests.</p>
+        </div>
+    </section>
+
+    <!-- Team -->
+    <section id="team">
+        <div>
+            <h2>Our Team</h2>
+            <p>Our bakers and pastry chefs bring creativity and passion to every dessert, making each bite
+                unforgettable.</p>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+        <div>
+            <h2>Contact Us</h2>
+            <p>Email: orders@sweettreats.com | Phone: +123 456 7890</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 Sweet Treats Bakery. All Rights Reserved.</p>
+    </footer>
+</body>
+
+</html>
